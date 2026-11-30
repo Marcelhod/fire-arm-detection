@@ -1,3 +1,4 @@
-os
-ultralytics
-cv2
+ultralytics>=8.3,<9
+opencv-python-headless>=4.9
+numpy>=1.24
+pillow>=10.0
